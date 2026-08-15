@@ -1,0 +1,30 @@
+{
+  "topics": {
+    "oil prices": 0.92,
+    "geopolitics": 0.72,
+    "OPEC": 0.62,
+    "energy markets": 0.52,
+    "supply chain": 0.42,
+    "news": 0.44,
+    "current events": 0.44,
+    "headlines": 0.44,
+    "updates": 0.44,
+    "questioning strategies": 0.46,
+    "conversation starters": 0.46,
+    "inquiry techniques": 0.46,
+    "Spain-Italy border checks": 0.48,
+    "European border policy": 0.48,
+    "Political signal": 0.48,
+    "Migration crisis": 0.48,
+    "EU internal security": 0.48,
+    "Russia vessel seizures": 0.50,
+    "NATO tensions": 0.50,
+    "maritime disputes": 0.50,
+    "geopolitical escalation": 0.50,
+    "international security": 0.50
+  },
+  "questions_asked": [],
+  "liked_articles": [],
+  "skipped_articles": [],
+  "clicked_suggestions": []
+}

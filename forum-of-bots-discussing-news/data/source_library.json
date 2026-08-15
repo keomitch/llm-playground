@@ -1,0 +1,316 @@
+{
+  "sources": [
+    {
+      "url": "https://www.energyintel.com/rss/",
+      "name": "Energy Intelligence",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T18:41:29.560039",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://blogs.reuters.com/energy/feed/",
+      "name": "Reuters Energy Blog",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T18:41:29.560541",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/substack/profile/@opecwatch",
+      "name": "OPEC Watch (Substack)",
+      "platform": "substack",
+      "active": true,
+      "added_date": "2026-08-12T18:41:29.561053",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/reddit/r/Commodities",
+      "name": "r/Commodities on Reddit",
+      "platform": "reddit",
+      "active": true,
+      "added_date": "2026-08-12T18:41:29.561515",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/youtube/channel/UC2vT5g8V2qkY8oNK4f2X6Fg",
+      "name": "Cyrus J. (YouTube Energy Geopolitics)",
+      "platform": "youtube",
+      "active": true,
+      "added_date": "2026-08-12T18:41:29.562017",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/wordpress/site/heisenbergreport.com/feed",
+      "name": "Heisenberg Report",
+      "platform": "wordpress",
+      "active": true,
+      "added_date": "2026-08-12T18:45:29.778441",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://www.energyintel.com/rss/news",
+      "name": "Energy Intelligence",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T18:45:29.779187",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/substack/profile/@cyrusjharvey.substack.com",
+      "name": "Cyrus J. Harvey on Substack",
+      "platform": "substack",
+      "active": true,
+      "added_date": "2026-08-12T18:45:29.779770",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/reddit/r/r/Commodities",
+      "name": "r/Commodities",
+      "platform": "reddit",
+      "active": true,
+      "added_date": "2026-08-12T18:45:29.780217",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/youtube/channel/@AndreasStenoLarsen",
+      "name": "AndreasStenoLarsen on YouTube",
+      "platform": "youtube",
+      "active": true,
+      "added_date": "2026-08-12T18:45:29.780660",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/substack/profile/@energygeopolitics",
+      "name": "Heather Bresch's Energy and Geopolitics Substack",
+      "platform": "substack",
+      "active": true,
+      "added_date": "2026-08-12T18:59:54.893483",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://oilprice.com/rss/main",
+      "name": "OilPrice.com Energy News",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T18:59:54.893820",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/reddit/r/commodities",
+      "name": "r/Commodities (Oil & Energy Threads)",
+      "platform": "reddit",
+      "active": true,
+      "added_date": "2026-08-12T18:59:54.894100",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/twitter/user/business",
+      "name": "Bloomberg's Energy Daily on Twitter",
+      "platform": "twitter",
+      "active": true,
+      "added_date": "2026-08-12T18:59:54.894408",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/youtube/channel/@energyflux",
+      "name": "Energy Flux (YouTube channel on crude markets)",
+      "platform": "youtube",
+      "active": true,
+      "added_date": "2026-08-12T18:59:54.894674",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/wordpress/site/https://www.law.ox.ac.uk/research-subject-groups/centre-criminology/centreborder-criminologies/blog",
+      "name": "Border Criminologies Blog",
+      "platform": "wordpress",
+      "active": true,
+      "added_date": "2026-08-12T19:05:08.948528",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/substack/profile/@https://matti.substack.com",
+      "name": "Matti Huuhtanen Energy Markets Substack",
+      "platform": "substack",
+      "active": true,
+      "added_date": "2026-08-12T19:05:08.948913",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/reddit/r/AskEconomics",
+      "name": "r/AskEconomics",
+      "platform": "reddit",
+      "active": true,
+      "added_date": "2026-08-12T19:05:08.949365",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://euobserver.com/rss.xml",
+      "name": "EUobserver",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:05:08.949722",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://www.spglobal.com/commodityinsights/en/commodities/crude-oil/rss",
+      "name": "S&P Global Commodity Insights (Platts)",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:13:58.153660",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://www.hellenicshippingnews.com/category/markets/crude-oil/feed/",
+      "name": "Hellenic Shipping News (Oil & Tanker Feed)",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:13:58.154235",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://www.bruegel.org/rss",
+      "name": "Bruegel (EU Energy & Geopolitics)",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:13:58.154773",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/substack/profile/@energyflux",
+      "name": "Energy Flux (Substack)",
+      "platform": "substack",
+      "active": true,
+      "added_date": "2026-08-12T19:13:58.155204",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://www.marinetraffic.com/en/blog/feed/",
+      "name": "MarineTraffic Blog (Maritime & Security)",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:13:58.155670",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://feeds.bloomberg.com/markets/news.rss",
+      "name": "Bloomberg Energy & Commodities",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:20:41.063118",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/substack/profile/@frenchgermanborderwatch",
+      "name": "The French & German Border Watch (Substack)",
+      "platform": "substack",
+      "active": true,
+      "added_date": "2026-08-12T19:20:41.064438",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/substack/profile/@maritimegeopolitics",
+      "name": "Maritime Geopolitics (Substack)",
+      "platform": "substack",
+      "active": true,
+      "added_date": "2026-08-12T19:20:41.065307",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/youtube/channel/@cropprotectionfoodrisk",
+      "name": "Crop Protection & Food Risk (YouTube)",
+      "platform": "youtube",
+      "active": true,
+      "added_date": "2026-08-12T19:20:41.066177",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://www.energyintel.com/rss",
+      "name": "Energy Intelligence (Barrons)",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:28:11.495028",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/reddit/r/economics",
+      "name": "r/Economics (Reddit)",
+      "platform": "reddit",
+      "active": true,
+      "added_date": "2026-08-12T19:28:11.495557",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://euobserver.com/rss/border-migration",
+      "name": "EU Observer Border & Migration",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:28:11.496101",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://balkaninsight.com/feed/",
+      "name": "Balkan Investigative Reporting Network (BIRN)",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:28:11.496540",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "name": "Heard on the Street \u2014 Oil & Energy",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:33:14.509724",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://warontherocks.com/feed/",
+      "name": "War on the Rocks \u2014 Maritime & Security",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:33:14.511861",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://www.agri-pulse.com/rss",
+      "name": "Agri-Pulse \u2014 Crop & Economic Impact",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:33:14.513302",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://www.hellenicshippingnews.com/feed/",
+      "name": "Hellenic Shipping News",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:40:35.279767",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://www.mapa.gob.es/es/agri/feed.aspx",
+      "name": "Agricultura y Ganader\u00eda (MAPA Spain)",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:40:35.281353",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://www.atlanticcouncil.org/feed/?post_type=article&region=global&topic=energy-geoeconomics",
+      "name": "Atlantic Council - Geopolitics & Energy",
+      "platform": "rss",
+      "active": true,
+      "added_date": "2026-08-12T19:40:35.282736",
+      "engagement_score": 0.0
+    },
+    {
+      "url": "https://rsshub.app/substack/profile/@theenergymix",
+      "name": "The Energy Mix (Substack)",
+      "platform": "substack",
+      "active": true,
+      "added_date": "2026-08-12T19:40:35.284146",
+      "engagement_score": 0.0
+    }
+  ]
+}
